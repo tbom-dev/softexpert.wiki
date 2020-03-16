@@ -1,0 +1,1 @@
+![Diagrama Entidade Relacionamento (DER) da Aplicação](https://github.com/thiagobs-webdev/softexpert/blob/master/db/der.png)
