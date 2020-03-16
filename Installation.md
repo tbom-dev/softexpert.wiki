@@ -34,7 +34,7 @@
 * Este arquivo está no diretório: `db/soft_expert.sql`
 * A importação é possível com o comando abaixo, observando o `path` (diretório) do arquivo `soft_expert.sql` em seu servidor e o local do servidor (que pode ser `localhost`):
 
-> `psql -h localhost -U thiagobs -W -d soft_expert -f /opt/lamp/htdocs/sofexpert/db/soft_expert.sql`
+> `psql -h localhost -U thiagobs -W -d soft_expert -f /opt/lampp/htdocs/softexpert/db/soft_expert.sql`
 
 **Tudo certo até aqui? \o/ :)**
 
