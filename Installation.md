@@ -10,7 +10,7 @@
 2. Criação do usuário:
 * Faça login com usuário **postgres**
 
- `sudo su - postgres`
+ > `sudo su - postgres`
 
 * Crie o usuário:
 
@@ -40,7 +40,7 @@
 
 \# Deploy do projeto
 --------
-### Clonando o Repositório no Servidor ou realizar o upload:
+### > Clonando o Repositório no Servidor ou realizando o upload:
 1. Em seu servidor, abra o terminal e navegue até o local onde são executadas as aplicações:
 
 * Clone este repositório. Pule esta etapa caso faça deploy por outro meio:
@@ -80,7 +80,7 @@
 **Tudo certo até aqui? \o/ :) :P**
 
   
-5. Os dados de acesso ao **Banco de Dados** estão no arquivo **Config** no diretório _source/Config_:
+4. Os dados de acesso ao **Banco de Dados** estão no arquivo **Config** no diretório _source/Config_:
   ```
   "dbname" => "soft_expert"
   "username" => "thiagobs",
